@@ -8,5 +8,3 @@ When I read papers, I often meet some words that I don't know. So I search them 
 ***
 ### How do you use this repo?
 When you want to save some words that you don't know, you can first **fork** this repo to make is as your own repo, and then you can **create a pull request** to merge the old and new words together.
-
-Have fun ❤️ ❤️ ❤️ 
